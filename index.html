@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+
+    <!--lohin and signp-->
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <button class="btn btn-outline-warning me-2"><a class="text-dark" href="Login.html">Login</a></button>
+                <button class="btn btn-outline-warning"><a class="text-dark" href="SignUp.html">SignUp</a></button>
+            </div>
+
+            <div class="right">
+                <img src="imges/logo.png" alt="logo" style="max-width: 200px; height:150px; object-fit:contain;">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- navbars -->
+    <div class="container mt-2">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <a class="navbar-brand text-warning col-lg-3" href="#">Courses</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item active col-lg-3">
+                        <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#html">Html</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Css</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Js</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">React.js</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle col-lg" href="#" role="button" data-toggle="dropdown"
+                            aria-expanded="false">
+                            Track
+                        </a>
+                        <div class="dropdown-menu">
+                            <a class="dropdown-item" href="#">Frontend</a>
+                            <a class="dropdown-item" href="#">Backend</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Full Stack</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <!-- header contains jumbotron and list -->
+    <div class="container">
+        <div class="row mt-5">
+            <!-- jumbotron -->
+            <div class="col-lg-8">
+                <div class="jumbotron">
+                    <h1 class="display-4 text-warning">Courses!</h1>
+                    <p class="lead">This is a simple hero unit, a simple jumbotron-style component for calling extra
+                        attention to featured content or information.</p>
+                    <hr class="my-4">
+                    <p>It uses utility classes for typography and spacing to space content out within the larger
+                        container.</p>
+
+                    <form class="form-inline my-2 my-lg-0">
+                        <input class="form-control mr-sm-2 text-warning" type="search" placeholder="Search">
+                        <button class="btn btn-outline-warning my-2 my-sm-0" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+            <!-- list -->
+            <div class="col-lg-4">
+                <div class="list-group">
+                    <a data-toggle="collapse" href="#x"
+                        class="list-group-item list-group-item-action bg-warning dropdown-toggle" aria-current="true">
+                        Category
+                    </a>
+                    <div class="collapse show" id="x">
+                        <a href="#" class="list-group-item list-group-item-action">HTML</a>
+                        <a href="#" class="list-group-item list-group-item-action">CSS</a>
+                        <a href="#" class="list-group-item list-group-item-action">JS</a>
+                        <a href="#" class="list-group-item list-group-item-action">REACT.JS</a>
+                        <a href="#" class="list-group-item list-group-item-action">PHP</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- cards -->
+    <div class="container">
+        <div class="text-center m-5">
+            <h2 class="text-warning" style="font-size: 22px;">Courses</h2>
+            <p>هنا ستجد جميع الكورسات التعليمية</p>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 p-1 col-md-6 col-12">
+                <div class="card">
+                    <img src="imges/shuffle-01.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title" id="html">Html</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card's content.</p>
+                        <a href="#" class="btn btn-warning">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 p-1 col-md-6 col-12">
+                <div class="card">
+                    <img src="imges/shuffle-02.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Css</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card's content.</p>
+                        <a href="#" class="btn btn-warning">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 p-1 col-md-6 col-12">
+                <div class="card">
+                    <img src="imges/shuffle-03.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">JS</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card's content.</p>
+                        <a href="#" class="btn btn-warning">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 p-1 col-md-6 col-12">
+                <div class="card">
+                    <img src="imges/shuffle-04.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">PHP</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card's content.</p>
+                        <a href="#" class="btn btn-warning">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 p-1 col-md-6 col-12">
+                <div class="card">
+                    <img src="imges/shuffle-05.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">React.js</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card's content.</p>
+                        <a href="#" class="btn btn-warning">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 p-1 col-md-6 col-12">
+                <div class="card">
+                    <img src="imges/shuffle-06.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Python</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of
+                            the
+                            card's content.</p>
+                        <a href="#" class="btn btn-warning">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- slids -->
+    <div class="container p-1">
+        <div class="text-center m-5">
+            <h2 class="text-warning" style="font-size: 22px;">Learn More</h2>
+            <p>مصادر اخرى لتعلم البرمجة</p>
+        </div>
+        <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#carouselExampleCaptions" data-slide-to="0" class="active"></li>
+                <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+                <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="imges/img-01.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>First slide label</h5>
+                        <p>Some representative placeholder content for the first slide.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="imges/img-02.png" class="d-block w-100" alt="..." style="width:800px;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Second slide label</h5>
+                        <p>Some representative placeholder content for the second slide.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="imges/img-03.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Third slide label</h5>
+                        <p>Some representative placeholder content for the third slide.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-target="#carouselExampleCaptions"
+                data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-target="#carouselExampleCaptions"
+                data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- contact Us-->
+    <div class="container mt-5 mb-4">
+        <div class="text-center m-5">
+            <h2 class="text-warning" style="font-size: 22px;">CONTACT US</h2>
+            <p>تواصل معنا عبر ارسال مايلي</p>
+        </div>
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h3>اتصل بنا</h3>
+                <p>لكي تتواصل معنا وتحصل على المزيد من العروض الخاصة بنا .</p>
+
+                <form>
+                    <div class="form-group">
+                        <label>البريد الالكتروني</label>
+                        <input type="email" class="form-control" placeholder="Enter email">
+                    </div>
+
+                    <div class="form-group">
+                        <label>اترك رسالة</label>
+                        <textarea class="form-control"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-outline-warning">Submit</button>
+                </form>
+            </div>
+            <!-- العمود الخاص بالصورة -->
+            <div class="col-md-6 text-center">
+                <img src="imges/contact.png" class="img-fluid" alt="course image">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer class="text-center bg-dark" style="border-top: 10px solid #ffc107;">
+        <!-- Grid container -->
+        <div class="container p-4 pb-0 m-7">
+            <!-- Section: Social media -->
+            <section class="mb-4">
+                <!-- Facebook -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #3b5998;"
+                    href="#!" role="button"><i class="fab fa-facebook-f"></i></a>
+
+                <!-- Twitter -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #55acee;"
+                    href="#!" role="button"><i class="fab fa-twitter"></i></a>
+
+                <!-- Google -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #dd4b39;"
+                    href="#!" role="button"><i class="fab fa-google"></i></a>
+
+                <!-- Instagram -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #ac2bac;"
+                    href="#!" role="button"><i class="fab fa-instagram"></i></a>
+
+                <!-- Linkedin -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #0082ca;"
+                    href="#!" role="button"><i class="fab fa-linkedin-in"></i></a>
+                <!-- Github -->
+                <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #333333;"
+                    href="#!" role="button"><i class="fab fa-github"></i></a>
+            </section>
+            <!-- Section: Social media -->
+        </div>
+        <!-- Grid container -->
+
+        <!-- Copyright -->
+        <div class="text-center p-3 text-light" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2020 Copyright:
+            <a class="text-warning" href="https://Courses.com/">Courses.com</a>
+        </div>
+        <!-- Copyright -->
+    </footer>
+
+
+
+
+
+
+
+
+
+    <button id="backToTop" class="btn btn-warning">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/popper.min.js"></script>
+    <script src="js/jquery-3.7.1.slim.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
